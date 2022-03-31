@@ -1,8 +1,12 @@
 # Documentação SomosChat Script
 
+[texto]
 
-Variaveis
+### Variáveis
 
+[texto explicativo]
+
+```
 %variavel% - Variável tipo sessao campo Texto ou Número
 $variavel$ - Variável do sistema Texto ou Número
 @@msg[n] - Retorna com mensagem template
@@ -12,11 +16,15 @@ $variavel$ - Variável do sistema Texto ou Número
 @@gim[n] - Agrupamento de Arquivos da Galeria
 @@gaq[n] - Agrupamento de Arquivos da Galeria
 @@vcd[uid] - Obtem o cartão do usuário
+```
 
-Quando é iniciado uma sessão o sistema cria 2 tipos de memórias, a memoria permanente que armazena todas respostas do usuário e a memoria da cena, que armazena em tempo de execução da cena atual, na cena subsequente ela é recriada.
+Quando é iniciado uma sessão o sistema cria 2 tipos de memórias:
+1.  A memória permanente que armazena todas respostas do usuário;
+2.  A memoria da cena, que armazena em tempo de execução da cena atual, na cena subsequente ela é recriada.
 
-Variáveis do Sistema
+### Variáveis do Sistema
 
+```
 $session_id$ - Id da sessao 1337,
 $service_id$ - Id do Serviço 1,
 $user_id$ - User ID 3,
@@ -48,27 +56,36 @@ $user_horaiso$ - Hora e minuto do usuário no formato 0712
 $user_hora$ - Hora do usuário no formato 07
 $user_diasemana$ - Dia da semana do usuário em formato númerico - 1 domingo a 7 sabado
 $user_periododia$ - Infoma a saudação do dia em formato númerico - 1 manhã, 2 tarde e 3 noite
+```
 
-Variáveis de Memoria padrão
+### Variáveis de memória - Padrão
 
+```
 %user_id% - User ID 3,
-%user_username% - Usuário do aplicativo de comunicação "557199720787@c.us",
+%user_username% - Usuário do aplicativo de comunicação "557199999999@c.us",
 %user_name% - Nome original do comunicador "Paulo Corcino"
 %user_sessionid% - Id da sessao
 %user_ban% - Se o Usuario foi Banido
 %user_phone% - Telefone do usuario (whatsapp)
+```
 
-Varivavés de Memória tipo objeto
+### Variáveis de memória - Tipo objeto
 
+```
 %binario% - Variaveis do tipo binário terão como conteúdo [objeto];[arquivo binário]
-
+```
 Caso utilize uma váriavel binário em uma saída, o objeto será enviado na mensagem.
-
+```
 %data% - Variaveis do tipo data terão o formato ISO [ano]-[mes]-[dia]T[hora]:[minuto]:[segundo]
+```
 
-Variaveis Json
+### Variáveis - Extrair valor de atributos de textos em formato JSON
 
-%variavel@chave% - Permite obter valor de uma chave json armazenado em uma variavel, pode-se tambem gravar informação em estrutura json em memoria
+```
+%variavel@atributo% - Permite obter valor de uma chave json armazenado em uma variavel, pode-se tambem gravar informação em estrutura json em memoria
+```
+
+[exemplo]
 
 Variaveis Texto - Formtação
 
