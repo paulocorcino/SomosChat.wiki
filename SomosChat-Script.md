@@ -220,7 +220,11 @@ Permite encerrar  o processamento da cena imediatamente redirecionando para outr
 
 Mostra sequencia de caracteres
 
-```:esq([variavel],[texto],[quantidade caracteres])```
+```:esq([variavel],[texto / variavel],[quantidade caracteres])```
+
+- ``[variavel]`` - Informe uma variável que armazenará o resultado
+- ``[texto / variavel ]`` - Texto ou variável
+- ``[quantidade caracteres]`` - Quantidade de caracteres a capturar.
 
 ### Controle de Acesso
 
