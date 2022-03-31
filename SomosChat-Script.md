@@ -87,14 +87,16 @@ Caso utilize uma váriavel binário em uma saída, o objeto será enviado na men
 
 [exemplo]
 
-Variaveis Texto - Formtação
+### Variáveis Texto - Formatação
 
+```
 :unescape - Remove caracteres especiais
 :1 .. :[n] - retorna o primeira palavra, [n] posição
+```
 
+### Variáveis - Extrair dados de datas
 
-Obter valores especiais
-
+```
 %data:data% - Obtem em formato iso inteiro 
 %data:datahora% - Obtem em formato iso inteiro 
 %data:dataiso% - Obtem em formato iso inteiro 
@@ -105,20 +107,24 @@ Obter valores especiais
 %data:hora% - Obtem hora
 %data:diasemana% - Obtem dia da semana
 %data:periododia% - Infoma a saudação do dia em formato númerico - 1 manhã, 2 tarde e 3 noite
+```
 
-Variáveis de atendimento
+[Exemplo]
 
-$atend_id$ - Id do atendimento
-$atend_sit$ - Situação do Atendimento
-$atend_grpnome$ - Nome do Grupo de Atendentes
+### Variáveis de atendimento
 
+[texto]
+
+```
 %atend_id% - Id do atendimento
 %atend_sit% - Situação do Atendimento
 %atend_grpnome% - Nome do Grupo de Atendentes
 %atend_posicao% - Número de pessoas na fila
-
 %atend_nome% - Nome da Atendente, apenas quando inicia o atendimento
 %atend_username% - usuario atendente
+```
+
+[exemplo]
 
 Operar Váriaveis
 
