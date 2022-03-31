@@ -216,11 +216,11 @@ Permite encerrar  o processamento da cena imediatamente redirecionando para outr
 ::ign("[valor1]";"[valor 2]";...)
 ```
 
-### Texto
+### Esquerda
 
-::esq([variavel],[texto],[quantidade caracteres]) - Mostra sequencia de caracteres 
+Mostra sequencia de caracteres
 
-##
+```:esq([variavel],[texto],[quantidade caracteres])```
 
 ### Controle de Acesso
 
