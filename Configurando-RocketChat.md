@@ -1,5 +1,19 @@
 # **Configuração Ominichannel**
 
+**Configurações Gerais**
+
+Clique no ícone do seu usuário, clique na opção Administração.
+Localize a opção Omnichannel.
+
+Ative as seguintes opções:
+
+Omnichannel habilitado
+* Método de roteamento de omnichannel - Seleção Manual
+* Mostrar lista da fila para todos os agentes.
+
+Desative a opção:
+* Solicitar comentário ao encerrar a conversa.
+
 **Webhooks**
 
 Informe a URL do Webhooks na plataforma do Somos Chat, acesse **Módulos > RocketChat > Configurações**, copie a URL e cole no campo URL do Webhook.
@@ -7,11 +21,6 @@ Preencha o token secreto gerando o o token na plataforma Somos Chat, acesse **M�
 Enviar Solicitaçõies em, deve ser marcado as opções: Iniciar conversa, Fechar conversa, Conversa realizada, Conversa em fila, Encaminhando, Mensagens offline, Mensagens do visitante, Mensagens do agente.
 
 Salve, clique na opção "Enviar teste" para confirmar o sucesso da configuração.
-
-**Departamentos**
-
-Clique o botão + Novo, ative o campo "Ativado", informe o nome do departamento, vincule os agentes.
-No Somos Chat, é preciso vincular o Canal com um Departamento, clique em **Atendimento > Configurações > Canais**,  Escolha o Canal, clique no botão Opções **Adicionais > Escolha o Departamento**.
 
 **Token de Segrança**
 
@@ -23,20 +32,11 @@ Digite um código que identifique o acesso pessoal, clique na opção ignorar Au
 Copie o conteúdo informado, pois só será exibido uma única vez.
 Preencha os campos de integração no Somos Chat disponíveis no caminho **Módulos > RocketChat > Configurações**.
 
-**Configurações Gerais**
-
-Clique no ícone do seu usuário, clique na opção Administração.
-Localize a opção Ominichannel.
-
-Ative as seguintes opções:
-
-Omnichannel habilitado
-* Método de roteamento de omnichannel - Seleção Manual
-* Mostrar lista da fila para todos os agentes.
-
-Desative a opção:
-* Solicitar comentário ao encerrar a conversa.
-
 **Script criação ambiente RocketChat**
 
 [Passo a passo aqui](https://github.com/paulocorcino/SomosChat/tree/main/rockchat)
+
+**Departamentos**
+
+Clique o botão + Novo, ative o campo "Ativado", informe o nome do departamento, vincule os agentes.
+No Somos Chat, é preciso vincular o Canal com um Departamento, clique em **Atendimento > Configurações > Canais**,  Escolha o Canal, clique no botão Opções **Adicionais > Escolha o Departamento**.
