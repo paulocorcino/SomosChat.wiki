@@ -75,7 +75,7 @@ $user_periododia$ - Infoma a saudação do dia em formato númerico - 1 manhã, 
 ```
 %binario% - Variaveis do tipo binário terão como conteúdo [objeto];[arquivo binário]
 ```
-Caso utilize uma váriavel binário em uma saída, o objeto será enviado na mensagem.
+Caso utilize uma variável binário em uma saída, o objeto será enviado na mensagem.
 ```
 %data% - Variaveis do tipo data terão o formato ISO [ano]-[mes]-[dia]T[hora]:[minuto]:[segundo]
 ```
@@ -127,12 +127,12 @@ Caso utilize uma váriavel binário em uma saída, o objeto será enviado na men
 
 [exemplo]
 
-## Operando Váriaveis
+## Operando Variáveis
 
-### Armazena valor na memoria da sessão
+### Armazena valor na memória da sessão
 ```::mem("nome variavel","Valor")```
 
-### Armazena valor na memoria da cena
+### Armazena valor na memória da cena
 ```::var("nome variavel","Valor")```
 
 ### Limpa a memória da sessão
@@ -230,24 +230,24 @@ Mostra sequencia de caracteres
 
 **Registrar**
 
-Registrar o usuário na plataforma e armazena as variaveis de memoria para utilização nos proximos logins.
+Registrar o usuário na plataforma e armazena as variáveis de memória para utilização nos próximos logins.
 
 ``` ::reg([chave1],[chave2 (opcional)],[informe 1 para unico]) ```
 
-1. Em caso erro a variavel ``$reg_erro$`` retorna ``1``
+1. Em caso erro a variável ``$reg_erro$`` retorna ``1``
 2. Após registrar considerar a variável ``%login_[chave1]% = 1``
 
 **Logar**
 
 ```::lgn([chave1],[chave2 (opicional)])```
 
-Caso seja sucesso a variavel ``%login_[chave1]%`` assume as situações.
+Caso seja sucesso a variável ``%login_[chave1]%`` assume as situações.
 
 - ``-1`` - Tem login, mas pendente chave2
 - ``0`` - Não Logado
 - ``1`` - Logado
 
-Quando possui ``chave 2`` a variavel ``%chave2_[chave1]%`` assume o valor correspondente.
+Quando possui ``chave 2`` a variável ``%chave2_[chave1]%`` assume o valor correspondente.
 
 **Efetuar logoff**
 
@@ -285,7 +285,7 @@ $set_retorno$ = 1 - Sucesso
 
 ### Formulários
 
-Permite que o sistema crie um formulário preenchido com as respotas do bot, o retorno é armazenado nas variaveis de sistema ``$formguid$`` ``$formurl$``
+Permite que o sistema crie um formulário preenchido com as respostas do bot, o retorno é armazenado nas variáveis de sistema ``$formguid$`` ``$formurl$``
 
 ```::frm([cod forms])```
 
@@ -299,7 +299,7 @@ URL Externo - Permite referenciar algum link externo para exibição de informa�
 
 ### Sessão
 
-Retorna na variavel ``$limitesessao$`` se igual ``1`` está no limite ou ``0`` acima do limite determinado
+Retorna na variável ``$limitesessao$`` se igual ``1`` está no limite ou ``0`` acima do limite determinado.
 
 ```::lmt()```
 
@@ -309,12 +309,12 @@ Retorna na variavel ``$limitesessao$`` se igual ``1`` está no limite ou ``0`` a
 
 Retorno
 
-``%api_retorno%`` - Retorna o conteudo da API
+``%api_retorno%`` - Retorna o conteúdo da API
 ``$api_status$``  - Se 1 processou normalmente, se 0 houve erro no carregamento
 
-Utilize a variavel ``$count_repeat$`` para controle de tentativas caso o retorno da API seja false
+Utilize a variável ``$count_repeat$`` para controle de tentativas caso o retorno da API seja ``false``.
 
-Retorno da API deve ser em formato Json com a seguinte estrutura
+Retorno da API deve ser em formato JSON com a seguinte estrutura.
 
 ```
 {
@@ -326,17 +326,29 @@ Retorno da API deve ser em formato Json com a seguinte estrutura
 } 
 ```
 
-caso o retorno não esteja no padrão todo o conteudo retornado é armazenado em %api_retorno%.
+Caso o retorno não esteja no padrão todo o conteúdo retornado é armazenado em %api_retorno%.
+
+**Headers - Authorization**
+
+É possível encaminhar na requisição uma header de autorização, utilize a linha abaixo como exemplo antes de solicitar a requisição. 
+
+```
+## API Autorization
+::api("authorization", "Basic YXZha2phbkBtYWlsLnJ1OnRlc3Rl")
+
+## API Post
+::api("POST","https://webhook.site/4b4a9c22-5532-40f4-98dc-3439f602a268")
+```
 
 ### PDF
 
-Permite armazenar em memoria um arquivo em formato PDF
+Permite armazenar em memória um arquivo em formato PDF
 
 ```::pdf("[mem]","[nome]",[conteudo html ou url],[charset (opcional)],[orientacao (opcional)],[papel (opcional)])```
 
 - ``chartset`` - ISO-8856, UTF-8 etc
 - ``orientação`` - P (Paisagem) ou R (Retrato) - padrão R
-- ``papel`` - A4, A3 ou Letter - padão Letter
+- ``papel`` - A4, A3 ou Letter - padrão Letter
 
 ### BAN
 
@@ -344,28 +356,54 @@ Bane usuário por um tempo determinado.
 
 ```::ban([limite tentativas],[tempo em minutos banimento],{acoes},[variavel ref (opcional)])```
 
-- limite tentativas - Numero de tentativas antes de banir
+- limite tentativas - Número de tentativas antes de banir
 - tempo - Tempo para o banimento
 - {acoes} - direção
-- variavel - Variavel referencia para limite de tentativas, por padrão é utilizado $count_repeat$
+- variavel - Variável referência para limite de tentativas, por padrão é utilizado $count_repeat$
 
 ### Opção
 
 ```::opc("[mem]",[cod lista],[num opc],[ir para],[ordem],[tp opcao],"[format]",[separador],"[opcao adicional]",[ir para adicional])```
 
-Esta função possibilita a criação de um menu de opções dinamico
+Esta função possibilita a criação de um menu de opções dinâmico.
 
 Obrigatórios 
 
-- [mem] - nome da memoria onde será armazenado o resultado
+- [mem] - nome da memória onde será armazenado o resultado
 - [cod grupo lista] - Código de um grupo de lista
 - [ir para] - Informe {#n} - n cena ou demais tipos de ações de saída
 
 Opcionais
 
 - [ordem] - 0 - cresc., 1 - decrecen. e 2 - aleatório
-- [tp opcao] - Tipo do valor campo opção, 0 númerico (1 - n) ou 1 - Nome 
+- [tp opcao] - Tipo do valor campo opção, 0 numérico (1 - n) ou 1 - Nome 
 - [formato] - Formatação das opções utilize a identificação op para opção e txt para texto, exemplo. "*:op* - :txt" O sistema irá formatar com negrito entre as opções e um traço com o texto.
 - [separador] - Define 0 - quebrar linha, 1 - espaço ou 2 - virgula
 - [opcao adicional] - Escreve alguma opção adicional
 - [ir para adicional] - Informe {#n} - n cena ou demais tipos de ações de saída
+
+### Download de binários - Imagens, Vídeos, Documentos e Áudios.
+
+Os binários na plataforma Somos Chat possuem um ID único de identificação. Abaixo segue um exemplo.
+
+```
+3e8400173f662f24caaa_jpeg@1@18858@387A6051D8244AE39B6D
+```
+
+É possível baixar este arquivo através da URL.
+
+```
+https://[url platafoma Somos Chat]/[seu app]/getfile.rule?sys=BOT&arquivo=[ID arquivo]
+```
+
+Segue um exemplo:
+
+```
+https://app.somos.chat/somos/getfile.rule?sys=BOT&arquivo=3e8400173f662f24caaa_jpeg@1@18858@387A6051D8244AE39B6D
+```
+
+### Documentação de API da plataforma
+
+Todo conteúdo para consumir API da Somos Chat está na URL abaixo.
+
+[Postman Public](https://documenter.getpostman.com/view/10627449/TVYF8yP1)
