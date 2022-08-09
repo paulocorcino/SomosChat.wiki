@@ -86,7 +86,23 @@ Caso utilize uma variável binário em uma saída, o objeto será enviado na men
 %variavel@atributo% - Permite obter valor de uma chave json armazenado em uma variavel, pode-se tambem gravar informação em estrutura json em memoria
 ```
 
-[exemplo]
+**Exemplo**
+
+Considerando uma variável chamada ``%filme%`` onde foi atribuído o JSON no exemplo abaixo.
+
+```
+{
+     "titulo": "JSON James",
+     "resumo": "a história de uma lenda do velho oeste",
+     "ano": 2012
+}
+```
+
+Para obter o valor de "ano" utilize a seguinte sintaxe.
+
+```
+%filme@ano% 
+```
 
 ### Variáveis Texto - Formatação
 
@@ -291,11 +307,24 @@ Permite que o sistema crie um formulário preenchido com as respostas do bot, o 
 
 ### Tabelas
 
+**Registrar**
+
 Permitem armazenar o resultado das pesquisas para consultas futuras, retorna ``$tabretorno$`` igual a ``1`` se ok.
 
 ```::tab([cod tab],[mem ou var identificador],[mem ou var URL Externo (opcional)])```
 
 URL Externo - Permite referenciar algum link externo para exibição de informação na tabela
+
+**Resgatar Dados**
+
+Permite obter os dados armazenados em uma tabela.
+
+```::gtb([cod tab],[mem ou var identificador],[variavel])```
+
+Caso exista dados ``$tabretorno$`` assumirá o valor ``1``.
+
+``%[variavel]%`` informada armazenará um JSON contendo os dados.
+
 
 ### Sessão
 
