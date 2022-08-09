@@ -323,7 +323,7 @@ Permite obter os dados armazenados em uma tabela.
 
 Caso exista dados ``$tabretorno$`` assumirá o valor ``1``.
 
-``%[variavel]%`` informada armazenará um JSON contendo os dados.
+``%[variavel]%`` informada armazenará um JSON contendo os dados. Veja como utilizar variáveis JSON [[aqui](https://github.com/paulocorcino/SomosChat/wiki/SomosChat-Script#vari%C3%A1veis---extrair-valor-de-atributos-de-textos-em-formato-json)]
 
 
 ### Sessão
