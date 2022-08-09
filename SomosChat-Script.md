@@ -82,9 +82,8 @@ Caso utilize uma variável binário em uma saída, o objeto será enviado na men
 
 ### Variáveis - Extrair valor de atributos de textos em formato JSON
 
-```
-%variavel@atributo% - Permite obter valor de uma chave json armazenado em uma variavel, pode-se tambem gravar informação em estrutura json em memoria
-```
+``%variavel@atributo%`` - Permite obter valor de uma chave json armazenado em uma variavel, pode-se tambem gravar informação em estrutura json em memoria
+
 
 **Exemplo**
 
