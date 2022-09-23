@@ -384,7 +384,7 @@ Permite obter o contúdo do texto a direita.
 
 ```::dir("[mem]","[texto]",[quantidade])```
 
-# Exemplo
+**Exemplo**
 
 ```
 ::dir("teste","Paulo Corcino",7)
@@ -397,7 +397,7 @@ Obtem a quantidade de caracteres de um texto.
 
 ```::len("[mem]","[texto]")```
 
-## Exemplo
+**Exemplo**
 
 ```
 ::len("teste","Paulo Corcino")
@@ -410,7 +410,7 @@ Permite obter parte de um texto, informe a posição incial e a quantidade de ca
 
 ```::sbt("[mem]","[texto]", [posição inicial], [quantidade de caracteres])```
 
-## Exemplo
+**Exemplo**
 
 ```
 ::sbt("teste","Paulo Corcino",7,3)
@@ -423,7 +423,7 @@ Permite substituir um caracter ou texto encontrado por outro texto ou caracter.
 
 ```::rpl("[mem]","[texto]", "[texto ou caracter a ser susbtituido]", "[texto ou caracter a assumir]")```
 
-## Exemplo
+**Exemplo**
 
 ```
 ::rpl("teste","Paulo Corcino","Paulo","João")
@@ -436,7 +436,7 @@ Obtem referência de um binário a partir de uma URL. Podemos usar esta função
 
 ```::gbn("[mem]","[url]")```
 
-## Exemplo
+**Exemplo**
 
 ```
 ::gbn("teste","https://cdn-icons-png.flaticon.com/512/124/124034.png")
