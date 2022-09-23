@@ -378,6 +378,65 @@ Permite armazenar em memória um arquivo em formato PDF
 - ``orientação`` - P (Paisagem) ou R (Retrato) - padrão R
 - ``papel`` - A4, A3 ou Letter - padrão Letter
 
+### Direita
+
+Permite obter o contúdo do texto a direita.
+
+```::dir("[mem]","[texto]",[quantidade])```
+
+# Exemplo
+
+```::dir("teste","Paulo Corcino",7)
+::msg("%teste%")```
+
+### Tamanho do texto
+
+Obtem a quantidade de caracteres de um texto.
+
+```::len("[mem]","[texto]")```
+
+## Exemplo
+
+```::len("teste","Paulo Corcino")
+::msg("%teste%")```
+
+### Subsequência
+
+Permite obter parte de um texto, informe a posição incial e a quantidade de caracteres a ser obtido.
+
+```::sbt("[mem]","[texto]", [posição inicial], [quantidade de caracteres])```
+
+## Exemplo
+
+```::sbt("teste","Paulo Corcino",7,3)
+::msg("%teste%")```
+
+### Substituir
+
+Permite substituir um caracter ou texto encontrado por outro texto ou caracter.
+
+```::rpl("[mem]","[texto]", "[texto ou caracter a ser susbtituido]", "[texto ou caracter a assumir]")```
+
+## Exemplo
+
+```::rpl("teste","Paulo Corcino","Paulo","João")
+::msg("%teste%")```
+
+### Obter Binário
+
+Obtem referência de um binário a partir de uma URL. Podemos usar esta função como no exemplo para que o Somos Chat encaminhe uma imagem ou documento a partir de uma url para o contato.
+
+```::gbn("[mem]","[url]")```
+
+## Exemplo
+
+```
+::gbn("teste","https://cdn-icons-png.flaticon.com/512/124/124034.png")
+
+# exibe imagem
+::msg("",%teste%")
+```
+
 ### BAN
 
 Bane usuário por um tempo determinado.
