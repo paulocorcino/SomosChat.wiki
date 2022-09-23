@@ -432,8 +432,6 @@ Obtem referência de um binário a partir de uma URL. Podemos usar esta função
 
 ```
 ::gbn("teste","https://cdn-icons-png.flaticon.com/512/124/124034.png")
-
-# exibe imagem
 ::msg("",%teste%")
 ```
 
