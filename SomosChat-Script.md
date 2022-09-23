@@ -386,8 +386,10 @@ Permite obter o contúdo do texto a direita.
 
 # Exemplo
 
-```::dir("teste","Paulo Corcino",7)
-::msg("%teste%")```
+```
+::dir("teste","Paulo Corcino",7)
+::msg("%teste%")
+```
 
 ### Tamanho do texto
 
@@ -397,8 +399,10 @@ Obtem a quantidade de caracteres de um texto.
 
 ## Exemplo
 
-```::len("teste","Paulo Corcino")
-::msg("%teste%")```
+```
+::len("teste","Paulo Corcino")
+::msg("%teste%")
+```
 
 ### Subsequência
 
@@ -408,8 +412,10 @@ Permite obter parte de um texto, informe a posição incial e a quantidade de ca
 
 ## Exemplo
 
-```::sbt("teste","Paulo Corcino",7,3)
-::msg("%teste%")```
+```
+::sbt("teste","Paulo Corcino",7,3)
+::msg("%teste%")
+```
 
 ### Substituir
 
@@ -419,8 +425,10 @@ Permite substituir um caracter ou texto encontrado por outro texto ou caracter.
 
 ## Exemplo
 
-```::rpl("teste","Paulo Corcino","Paulo","João")
-::msg("%teste%")```
+```
+::rpl("teste","Paulo Corcino","Paulo","João")
+::msg("%teste%")
+```
 
 ### Obter Binário
 
@@ -432,6 +440,8 @@ Obtem referência de um binário a partir de uma URL. Podemos usar esta função
 
 ```
 ::gbn("teste","https://cdn-icons-png.flaticon.com/512/124/124034.png")
+
+# exibe imagem
 ::msg("",%teste%")
 ```
 
