@@ -450,6 +450,18 @@ Obtem referência de um binário a partir de uma URL. Podemos usar esta função
 ::msg("",%teste%")
 ```
 
+### Webhook
+
+Permite encaminhar para um endpoint um JSON contendo as informações da memória do bot.
+
+Crie uma referência para um Webhook em Módulos > Webhook.
+Insira uma referência (ref) e especifique uma URL. Para testes, recomendamos a utilização do serviço [Webhook.site](https://webhook.site/).
+Utilize o botão "play" para testar o envio de mensagem ao webhook.
+
+```::whk("[ref]")```
+
+Conteudo do web
+
 ### BAN
 
 Bane usuário por um tempo determinado.
