@@ -113,6 +113,7 @@ Para obter o valor de "ano" utilize a seguinte sintaxe.
 ```
 :unescape - Remove caracteres especiais
 :1 .. :[n] - retorna o primeira palavra, [n] posição
+:s - Converte um valor númerico para texto
 ```
 
 ### Variáveis - Extrair dados de datas
@@ -150,7 +151,11 @@ Para obter o valor de "ano" utilize a seguinte sintaxe.
 ## Operando Variáveis
 
 ### Armazena valor na memória da sessão
-```::mem("nome variavel","Valor")```
+```::mem("nome variavel","Valor","[tipo]")```
+
+```::enc("nome variavel","Valor","[tipo]")``` - O valor é gravado na memoria criptografado, na recuperação o processo é identico
+
+[tipo] - define o tipo do valor - string | int
 
 ### Armazena valor na memória da cena
 ```::var("nome variavel","Valor")```
@@ -365,12 +370,17 @@ Caso o retorno não esteja no padrão todo o conteúdo retornado é armazenado e
 
 É possível encaminhar na requisição uma header de autorização, utilize a linha abaixo como exemplo antes de solicitar a requisição. 
 
+[lista de atributos] - Informe os atributos que deseja encaminhar na API, este atributo do metodo é opcional.
+
 ```
 ## API Autorization
 ::api("authorization", "Basic YXZha2phbkBtYWlsLnJ1OnRlc3Rl")
 
+## API Header 
+::api("[sua header]", "[valor]")
+
 ## API Post
-::api("POST","https://webhook.site/4b4a9c22-5532-40f4-98dc-3439f602a268")
+::api("POST","https://webhook.site/4b4a9c22-5532-40f4-98dc-3439f602a268","[lista de atributos]")
 ```
 
 ### PDF
