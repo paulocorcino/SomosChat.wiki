@@ -94,7 +94,8 @@ Considerando uma variável chamada ``%filme%`` onde foi atribuído o JSON no exe
      "titulo": "JSON James",
      "resumo": "a história de uma lenda do velho oeste",
      "ano": 2012,
-     "info": { "tempo": 120, "estilo": "ação" }
+     "info": { "tempo": 120, "estilo": "ação" },
+     "ack": [{ "menu": "ação" }]
 }
 ```
 
@@ -104,8 +105,11 @@ Para obter o valor de "ano" utilize a seguinte sintaxe.
 %filme@ano% 
 
 # para obter uma subchave
+%filme@info@tempo%
 
-%filme@info:tempo% 
+# para obter uma lista e subchave
+%filme@ack@1@menu%
+ 
 ```
 
 ### Variáveis Texto - Formatação
