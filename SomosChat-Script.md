@@ -159,8 +159,6 @@ Para obter o valor de "ano" utilize a seguinte sintaxe.
 
 ```::enc("nome variavel","Valor","[tipo]")``` - O valor é gravado na memoria criptografado, na recuperação o processo é identico
 
-```::jsn("json","{\"teste\":\"%t%\", \"var\":[\"%a%\"]}")``` - O valor é gravado na memoria em formato json
-
 [tipo] - define o tipo do valor - string | int
 
 ### Armazena valor na memória da cena
@@ -449,6 +447,46 @@ Permite substituir um caracter ou texto encontrado por outro texto ou caracter.
 ```
 ::rpl("teste","Paulo Corcino","Paulo","João")
 ::msg("%teste%")
+```
+
+### Randomico
+
+Permite obter um conteudo randomico.
+
+```::rnd("[tipo]","[mem]")```
+
+**Tipos**
+
+uuid       - Identificador Universal
+num:[n]    - Número randomico [n] informe o número maximo
+passwd:[n] - Texto alfanumerico [n] informe o número maximo de caracteres
+md5        - Texto MD5
+
+**Exemplo**
+
+```
+::rnd("uuid","minhavar")
+::msg("%minhavar%")
+```
+
+### JSON
+
+Permite obter um conteudo randomico.
+
+```::rnd("[tipo]","[mem]")```
+
+**Tipos**
+
+uuid       - Identificador Universal
+num:[n]    - Número randomico [n] informe o número maximo
+passwd:[n] - Texto alfanumerico [n] informe o número maximo de caracteres
+md5        - Texto MD5
+
+**Exemplo**
+
+```
+::rnd("uuid","minhavar")
+::msg("%minhavar%")
 ```
 
 ### Obter Binário
