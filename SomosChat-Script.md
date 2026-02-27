@@ -108,7 +108,14 @@ Para obter o valor de "ano" utilize a seguinte sintaxe.
 %filme@info@tempo%
 
 # para obter uma lista e subchave
-%filme@ack@1@menu%
+%filme@ack[0]@menu%
+
+# para obter total de iten de uma lista
+%filme@ack[len]%
+
+# para obter uma lista com todos valores do atributo
+%filme@ack[all]@menu%
+
  
 ```
 
