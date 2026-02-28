@@ -510,6 +510,21 @@ Obtem referência de um binário a partir de uma URL. Podemos usar esta função
 # exibe imagem
 ::msg("",%teste%")
 ```
+### Matriz e Array
+
+```
+Array
+::mtx("prod_id","2","%evox_data@medias[all]@media_product_id%")
+
+Matriz
+::mtx("prod_id","2","[%evox_data@medias[all]@media_product_id%, %evox_data@medias[all]@media_cod%]")
+```
+
+### Menu 
+
+```
+::mnu("menu","[%evox_data@medias[all]@media_number%,%evox_data@medias[all]@name%,%evox_data@medias[all]@media_product_id%]", "*[[:(arr):]* - Recarga Cartão - *:(arr(0)): / :(arr(1)):*] ", {RDV#1})
+```
 
 ### Webhook
 
