@@ -127,6 +127,15 @@ Para obter o valor de "ano" utilize a seguinte sintaxe.
 :s - Converte um valor númerico para texto
 ```
 
+### Variáveis Binários - Informações
+
+```
+:ext - Obtem a extensão do arquivo
+:filename - Obtem nome do arquivo
+:mime - retorna o mime file
+:url - Obtem URL para o binário
+```
+
 ### Variáveis - Extrair dados de datas
 
 ```
